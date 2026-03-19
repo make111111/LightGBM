@@ -54,7 +54,7 @@ def user_input_features():
     st.sidebar.subheader("治疗干预")
     vaso = st.sidebar.selectbox('使用血管加压素', ['否', '是'])
     crrt = st.sidebar.selectbox('使用 CRRT', ['否', '是'])
-    sedation = st.sidebar.selectbox('使用镇静药物', ['否', '是'])
+    sedation = st.sidebar.selectbox('使用镇静镇痛药物', ['否', '是'])
 
     # 将用户输入封装为字典 (Key 必须与训练时的特征名严格一致)
     # 注意：此处字典的 Key 依然保持模型所需的下划线格式，但在界面展示时已处理
